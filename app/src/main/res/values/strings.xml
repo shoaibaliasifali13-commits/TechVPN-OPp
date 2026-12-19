@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">techVPN</string>
+    <string name="brand_tech">tech</string>
+    <string name="brand_vpn">VPN</string>
+    <string name="badge_free_forever">100% Free</string>
+    <string name="badge_no_ads">No Ads</string>
+    <string name="status_tap_to_connect">Tap to Connect</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnecting">Disconnecting…</string>
+    <string name="status_stay_secure">Stay Secure &amp; Private</string>
+    <string name="label_your_ip">Your IP</string>
+    <string name="label_not_connected">Not Connected</string>
+    <string name="label_location">Location</string>
+    <string name="label_auto_select">Auto Select</string>
+    <string name="label_select_server">Select Server</string>
+    <string name="label_best_performance">Best Performance</string>
+    <string name="feature_fast_servers">Fast Servers</string>
+    <string name="feature_no_logs">No Logs</string>
+    <string name="feature_unlimited_bandwidth">Unlimited Bandwidth</string>
+    <string name="feature_multi_device">Multi-Device Support</string>
+    <string name="feature_safe_secure">Safe &amp; Secure</string>
+    <string name="feature_support">24/7 Support</string>
+    <string name="free_banner_title">100% Free Forever</string>
+    <string name="free_banner_subtitle">No Ads · All Countries Unlocked</string>
+    <string name="free_banner_action">All Free</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_protocol">VPN Protocol</string>
+    <string name="menu_other_options">Other VPN Options</string>
+    <string name="menu_about">About techVPN</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_servers">Servers</string>
+    <string name="nav_settings">Settings</string>
+    <string name="vpn_notification_channel_name">VPN Connection Status</string>
+    <string name="vpn_notification_channel_desc">Shows your active VPN proxy name and session controls.</string>
+    <string name="vpn_notification_disconnect">Disconnect</string>
+    <string name="cd_open_menu">Open navigation menu</string>
+    <string name="cd_power_button">Toggle VPN connection</string>
+    <string name="cd_brand_logo">techVPN shield logo</string>
+</resources>

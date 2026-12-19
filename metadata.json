@@ -1,0 +1,6 @@
+{
+  "name": "techVPN",
+  "description": "100% free, ad-free VPN client with global server locations, live proxy name display, speed stats, protocol settings, split tunneling, and custom proxy profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
